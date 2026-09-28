@@ -8,7 +8,7 @@
 
 Built for the **AI × Finance Hackathon by CFA Society Thailand** (2026). 🏆 **1st Place / WINNER!!!.**
 
-**🔗 Live demo:** [cfa-hackathon-demo.vercel.app](https://rm-advantage-engine.vercel.app/)
+**🔗 Live demo:** [rm-advantage-engine](https://rm-advantage-engine.vercel.app/)
 **📄 License:** [CC BY-NC 4.0](./LICENSE)
 
 ---
